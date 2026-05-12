@@ -1,6 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
+  serverExternalPackages: ['better-sqlite3', 'bcryptjs'],
+  images: {
+    remotePatterns: [{ protocol: 'http', hostname: 'localhost' }],
+  },
 };
 
 export default nextConfig;
